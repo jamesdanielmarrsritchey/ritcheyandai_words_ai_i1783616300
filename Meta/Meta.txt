@@ -1,0 +1,9 @@
+# Meta
+
+Name: Ritchey&AI Words AI
+Implementation: 1783616300
+Version: 0.1
+Release Type: Working Draft (WD)
+Long Identifier: Ritchey&AI Words AI i1783616300 v0.1
+Short Identifier: R&AIWAi1783616300v0.1
+Author: James Daniel Marrs Ritchey

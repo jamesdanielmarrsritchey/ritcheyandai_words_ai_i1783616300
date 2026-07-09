@@ -1,0 +1,3 @@
+# Description
+
+Ritchey&AI Words AI i1783616300 is a set of PHP functions for building a minimal simplistic AI, and running it. It generates characters.

@@ -1,0 +1,7 @@
+# Notes
+
+Some useful bits of information about the project.
+
+List:
+- The user must supply their own training data.
+- This project is very minimal, so results are unlikely to be of any real use.
